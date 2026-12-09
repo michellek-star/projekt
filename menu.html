@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Se menyn på Kafé Hörnet – kaffe, nybakat och lunch."
+    />
+    <title>Meny | Kafé Hörnet</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <a href="index.html" class="logo">Kafé Hörnet</a>
+
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          Meny ☰
+        </button>
+
+        <nav class="main-nav" id="main-nav">
+          <a href="index.html">Start</a>
+          <a href="menu.html" aria-current="page">Meny</a>
+          <a href="booking.html">Boka bord</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container menu-page">
+      <section class="page-intro">
+        <p class="eyebrow">Nybakat och hemlagat</p>
+        <h1>Meny</h1>
+        <p>
+          Allt bakas på plats varje morgon. Säg till om du har en allergi så
+          hjälper vi dig.
+        </p>
+      </section>
+
+      <section class="menu-section">
+        <h2>Kaffe</h2>
+
+        <div class="menu-list">
+          <article class="menu-item">
+            <div>
+              <h3>Bryggkaffe</h3>
+              <p>Dagens bryggning från Järna Rosteri. Påtår ingår.</p>
+            </div>
+            <span class="price">35 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Espresso</h3>
+              <p>Dubbel.</p>
+            </div>
+            <span class="price">32 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Cappuccino</h3>
+              <p>Espresso, mjölk, mjölkskum.</p>
+            </div>
+            <span class="price">45 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Latte</h3>
+              <p>Dubbel espresso och skummad mjölk.</p>
+            </div>
+            <span class="price">49 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Chai latte <span class="vegan-label">vegansk</span></h3>
+              <p>Kryddigt te med havremjölk.</p>
+            </div>
+            <span class="price">49 kr</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section">
+        <h2>Bakat</h2>
+
+        <div class="menu-list">
+          <article class="menu-item">
+            <div>
+              <h3>Kanelbulle</h3>
+              <p>Kardemumma i degen, pärlsocker på toppen.</p>
+            </div>
+            <span class="price">38 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Kardemummabulle</h3>
+              <p>Vår mest sålda.</p>
+            </div>
+            <span class="price">38 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Morotskaka <span class="vegan-label">vegansk</span></h3>
+              <p>Med frosting på cashew.</p>
+            </div>
+            <span class="price">45 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Chokladboll</h3>
+              <p>Klassikern, rullad i kokos.</p>
+            </div>
+            <span class="price">25 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Surdegsmacka</h3>
+              <p>Rostad, med västerbottenost och picklad rödlök.</p>
+            </div>
+            <span class="price">75 kr</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section">
+        <h2>Lunch</h2>
+        <p class="menu-note">Serveras 11.00–14.00</p>
+
+        <div class="menu-list">
+          <article class="menu-item">
+            <div>
+              <h3>Dagens soppa <span class="vegan-label">vegansk</span></h3>
+              <p>Byts varje dag, alltid med bröd.</p>
+            </div>
+            <span class="price">115 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Sallad med halloumi</h3>
+              <p>Rostade rotfrukter, linser, citronvinägrett.</p>
+            </div>
+            <span class="price">129 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Toast Hörnet</h3>
+              <p>Skinka, ost, senapskräm. Serveras med liten sallad.</p>
+            </div>
+            <span class="price">109 kr</span>
+          </article>
+
+          <article class="menu-item">
+            <div>
+              <h3>Dagens paj</h3>
+              <p>Fråga i disken.</p>
+            </div>
+            <span class="price">119 kr</span>
+          </article>
+        </div>
+      </section>
+
+      <div class="menu-booking">
+        <h2>Vill du besöka oss?</h2>
+        <p>Boka ett bord och njut av något gott hos oss.</p>
+        <a href="booking.html" class="button">Boka bord</a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>Hitta hit</h3>
+          <p>Hörngatan 12, 118 65 Stockholm.</p>
+          <p>Två minuter från Mariatorgets tunnelbana.</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Öppettider</h3>
+          <p>Måndag–fredag 07.30–18.00</p>
+          <p>Lördag–söndag 09.00–17.00</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Kontakt</h3>
+          <p>
+            <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
+          </p>
+          <p><a href="tel:0812345678">08-123 456 78</a></p>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>© Kafé Hörnet 2026</p>
+      </div>
+    </footer>
+  </body>
+</html>

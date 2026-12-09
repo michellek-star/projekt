@@ -1,8 +1,130 @@
 <!doctype html>
-<html>
+<html lang="sv">
   <head>
-    <meta charset="utf-8" />
-    <title>Café Hörnet</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kafé Hörnet – nybakat varje morgon och kaffe från Järna. Välkommen in!"
+    />
+    <title>Start | Kafé Hörnet</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <a href="index.html" class="logo">Kafé Hörnet</a>
+
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          Meny ☰
+        </button>
+
+        <nav class="main-nav" id="main-nav">
+          <a href="index.html" aria-current="page">Start</a>
+          <a href="menu.html">Meny</a>
+          <a href="booking.html">Boka bord</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-content">
+          <p class="eyebrow">Välkommen till Kafé Hörnet</p>
+          <h1>Fika som på farmors tid</h1>
+          <p>
+            Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett
+            hörn som alltid är ledigt för dig. Välkommen in.
+          </p>
+          <a href="booking.html" class="button">Boka bord</a>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/hero.svg" alt="Välkomnande kafémiljö" />
+        </div>
+      </section>
+
+      <section class="favorites container">
+        <div class="section-heading">
+          <p class="eyebrow">Något gott till kaffet</p>
+          <h2>Veckans favoriter</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="food-card">
+            <img src="images/cinnamon-bun.svg" alt="Nygräddad kanelbulle" />
+            <div class="card-content">
+              <h3>Kanelbulle</h3>
+              <p>Kardemumma i degen, pärlsocker på toppen. Bakad kl 06.30.</p>
+              <span class="price">38 kr</span>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <img src="images/latte.svg" alt="Latte i en kaffekopp" />
+            <div class="card-content">
+              <h3>Latte</h3>
+              <p>
+                Dubbel espresso och skummad mjölk. Havremjölk utan extra
+                kostnad.
+              </p>
+              <span class="price">49 kr</span>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <img src="images/soup.svg" alt="Dagens varma soppa" />
+            <div class="card-content">
+              <h3>Dagens soppa</h3>
+              <p>Rostad tomatsoppa med surdegsbröd och örtolja.</p>
+              <span class="price">115 kr</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="opening container">
+        <div class="opening-content">
+          <p class="eyebrow">Vi väntar på dig</p>
+          <h2>Öppet just nu</h2>
+          <p>Vi har öppet måndag–fredag 07.30–18.00 och helger 09.00–17.00.</p>
+          <p>Du hittar oss på Hörngatan 12, två minuter från Mariatorget.</p>
+          <a href="menu.html" class="text-link">Se hela menyn →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>Hitta hit</h3>
+          <p>Hörngatan 12, 118 65 Stockholm.</p>
+          <p>Två minuter från Mariatorgets tunnelbana.</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Öppettider</h3>
+          <p>Måndag–fredag 07.30–18.00</p>
+          <p>Lördag–söndag 09.00–17.00</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Kontakt</h3>
+          <p>
+            <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
+          </p>
+          <p><a href="tel:0812345678">08-123 456 78</a></p>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>© Kafé Hörnet 2026</p>
+      </div>
+    </footer>
+  </body>
 </html>
